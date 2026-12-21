@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310" role="img" aria-labelledby="trail-title trail-desc">
+  <title id="trail-title">Experience and Education Record, 2019 to present</title>
+  <desc id="trail-desc">Audit trail from IIT Bombay through UGRO Capital, MyShubhLife, NTU Singapore, and a research attachment.</desc>
+  <defs>
+    <style>
+      .sans { font-family: 'Host Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Atkinson Hyperlegible Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+    <clipPath id="trail-clip">
+      <rect x="0.5" y="0.5" width="1199" height="309" rx="9.5"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="310" rx="10" fill="#15191C"/>
+  <g clip-path="url(#trail-clip)">
+    <!-- Title Bar -->
+    <rect x="0" y="0" width="1200" height="42" fill="#15191C"/>
+    <text x="36" y="26" class="sans" font-size="14" font-weight="500" fill="#ECEFF2">Record</text>
+    <text x="1164" y="26" text-anchor="end" class="mono" font-size="12" font-weight="400" fill="#6EBCFC">2019 to present</text>
+    <line x1="0" y1="42" x2="1200" y2="42" stroke="#2D3135" stroke-width="1"/>
+
+    <!-- Column Header Strip -->
+    <rect x="0" y="42" width="1200" height="28" fill="#06080B"/>
+    <text x="36" y="60" class="sans" font-size="11.5" font-weight="500" letter-spacing="0.3" fill="#9DA2A8">Date</text>
+    <text x="176" y="60" class="sans" font-size="11.5" font-weight="500" letter-spacing="0.3" fill="#9DA2A8">Organization &amp; role</text>
+    <text x="576" y="60" class="sans" font-size="11.5" font-weight="500" letter-spacing="0.3" fill="#9DA2A8">Location</text>
+    <text x="706" y="60" class="sans" font-size="11.5" font-weight="500" letter-spacing="0.3" fill="#9DA2A8">Measured signal</text>
+    <line x1="0" y1="70" x2="1200" y2="70" stroke="#2D3135" stroke-width="1"/>
+
+    <!-- Vertical Spine -->
+    <line x1="148" y1="94" x2="148" y2="286" stroke="#484E54" stroke-width="1"/>
+
+    <!-- Rows -->
+    <text x="36" y="98.5" class="mono" font-size="12.5" font-weight="500" fill="#F7B83D">2026-12</text>
+    <text x="176" y="98.5" class="sans" font-size="13"><tspan fill="#F7B83D" font-weight="500">Research Attachment</tspan><tspan dx="6" fill="#9DA2A8" font-weight="400">·</tspan><tspan dx="6" fill="#ECEFF2" font-weight="400">Earth-observation ML</tspan></text>
+    <text x="576" y="98.5" class="sans" font-size="12.5" font-weight="400" fill="#9DA2A8">Singapore</text>
+    <text x="706" y="98.5" class="mono" font-size="12" font-weight="400" fill="#C3C8CC">Land surface temperature research</text>
+    <line x1="176" y1="118" x2="1164" y2="118" stroke="#2D3135" stroke-width="1"/>
+    <text x="36" y="146.5" class="mono" font-size="12.5" font-weight="400" fill="#6EBCFC">2026-08</text>
+    <text x="176" y="146.5" class="sans" font-size="13"><tspan fill="#ECEFF2" font-weight="500">NTU Singapore</tspan><tspan dx="6" fill="#9DA2A8" font-weight="400">·</tspan><tspan dx="6" fill="#C3C8CC" font-weight="400">MSc Data Science (to Dec 2027)</tspan></text>
+    <text x="576" y="146.5" class="sans" font-size="12.5" font-weight="400" fill="#9DA2A8">Singapore</text>
+    <text x="706" y="146.5" class="mono" font-size="12" font-weight="400" fill="#C3C8CC">College of Computing and Data Science</text>
+    <line x1="176" y1="166" x2="1164" y2="166" stroke="#2D3135" stroke-width="1"/>
+    <text x="36" y="194.5" class="mono" font-size="12.5" font-weight="400" fill="#6EBCFC">2025-01</text>
+    <text x="176" y="194.5" class="sans" font-size="13"><tspan fill="#ECEFF2" font-weight="500">MyShubhLife (GROx)</tspan><tspan dx="6" fill="#9DA2A8" font-weight="400">·</tspan><tspan dx="6" fill="#C3C8CC" font-weight="400">Lead ML Engineer (to Jun 2026)</tspan></text>
+    <text x="576" y="194.5" class="sans" font-size="12.5" font-weight="400" fill="#9DA2A8">Bengaluru</text>
+    <text x="706" y="194.5" class="mono" font-size="12" font-weight="400" fill="#C3C8CC">0.87 EWS AUC; 0.65 -&gt; 0.75 GNN; 12.5% MAPE</text>
+    <line x1="176" y1="214" x2="1164" y2="214" stroke="#2D3135" stroke-width="1"/>
+    <text x="36" y="242.5" class="mono" font-size="12.5" font-weight="400" fill="#6EBCFC">2023-06</text>
+    <text x="176" y="242.5" class="sans" font-size="13"><tspan fill="#ECEFF2" font-weight="500">UGRO Capital</tspan><tspan dx="6" fill="#9DA2A8" font-weight="400">·</tspan><tspan dx="6" fill="#C3C8CC" font-weight="400">Analyst, ML Processes (to Dec 2024)</tspan></text>
+    <text x="576" y="242.5" class="sans" font-size="12.5" font-weight="400" fill="#9DA2A8">Mumbai</text>
+    <text x="706" y="242.5" class="mono" font-size="12" font-weight="400" fill="#C3C8CC">-74% AWS Lambda cost; 60 s -&gt; 28 s; Gini 16 -&gt; 36</text>
+    <line x1="176" y1="262" x2="1164" y2="262" stroke="#2D3135" stroke-width="1"/>
+    <text x="36" y="290.5" class="mono" font-size="12.5" font-weight="400" fill="#6EBCFC">2019-07</text>
+    <text x="176" y="290.5" class="sans" font-size="13"><tspan fill="#ECEFF2" font-weight="500">IIT Bombay</tspan><tspan dx="6" fill="#9DA2A8" font-weight="400">·</tspan><tspan dx="6" fill="#C3C8CC" font-weight="400">B.Tech Mechanical Eng (to May 2023)</tspan></text>
+    <text x="576" y="290.5" class="sans" font-size="12.5" font-weight="400" fill="#9DA2A8">Mumbai</text>
+    <text x="706" y="290.5" class="mono" font-size="12" font-weight="400" fill="#C3C8CC">Undergraduate degree</text>
+
+    <!-- Spine Nodes -->
+    <circle cx="148" cy="94" r="8.5" fill="none" stroke="#F7B83D" stroke-width="1" stroke-opacity="0.45"/>
+    <circle cx="148" cy="94" r="4.5" fill="#F7B83D"/>
+    <circle cx="148" cy="142" r="4.5" fill="#0D1013" stroke="#6EBCFC" stroke-width="1.5"/>
+    <circle cx="148" cy="190" r="4.5" fill="#0D1013" stroke="#6EBCFC" stroke-width="1.5"/>
+    <circle cx="148" cy="238" r="4.5" fill="#0D1013" stroke="#6EBCFC" stroke-width="1.5"/>
+    <circle cx="148" cy="286" r="4.5" fill="#0D1013" stroke="#6EBCFC" stroke-width="1.5"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="309" rx="9.5" fill="none" stroke="#2D3135" stroke-width="1"/>
+</svg>

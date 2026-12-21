@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Shreyansh Goyal, Machine Learning Engineer</title>
+  <desc id="hero-desc">Profile banner and measured outcomes ledger across production credit risk systems.</desc>
+  <defs>
+    <style>
+      .sans { font-family: 'Host Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Atkinson Hyperlegible Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+    <clipPath id="ledger-clip">
+      <rect x="545.5" y="29.5" width="614" height="256" rx="9.5"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect x="0.5" y="0.5" width="1199" height="359" rx="10" fill="#0D1013" stroke="#2D3135" stroke-width="1"/>
+
+  <!-- Left Zone: Identity & Availability -->
+  <text x="40" y="50" class="sans" font-size="13" font-weight="400"><tspan fill="#6EBCFC" font-weight="500">Singapore</tspan><tspan dx="6" fill="#9DA2A8">·</tspan><tspan dx="6" fill="#9DA2A8">NTU MSc Data Science (Dec 2027) · IIT Bombay '23</tspan></text>
+  <line x1="40" y1="66" x2="518" y2="66" stroke="#2D3135" stroke-width="1"/>
+
+  <text x="40" y="124" class="sans" font-size="44" font-weight="500" letter-spacing="-1.2" fill="#ECEFF2">Shreyansh Goyal</text>
+
+  <text x="40" y="164" class="sans" font-size="16" font-weight="400" fill="#C3C8CC">Machine learning engineer. Three years in production</text>
+  <text x="40" y="188" class="sans" font-size="16" font-weight="400" fill="#C3C8CC">credit risk and AWS serving; now on a research attachment.</text>
+
+  <!-- Single-Line Availability Status Chip -->
+  <rect x="40" y="222" width="478" height="40" rx="6" fill="#38280A" stroke="#F7B83D" stroke-width="1" stroke-opacity="0.55"/>
+  <rect x="52" y="238.5" width="7" height="7" rx="1.5" fill="#F7B83D"/>
+  <text x="66" y="246" class="sans" font-size="11.5" font-weight="400"><tspan fill="#ECEFF2" font-weight="500">Open for Summer 2027 internships (May to Aug)</tspan></text>
+
+  <!-- Bottom Domain Hint -->
+  <line x1="40" y1="292" x2="518" y2="292" stroke="#2D3135" stroke-width="1"/>
+  <text x="40" y="318" class="sans" font-size="12.5" font-weight="400" fill="#9DA2A8">ML Engineering · Applied Science · Credit &amp; Risk ML · Open Source</text>
+
+  <!-- Right Zone: Console Production Diff Ledger -->
+  <rect x="545" y="29" width="615" height="257" rx="10" fill="#15191C"/>
+  <g clip-path="url(#ledger-clip)">
+    <!-- Title Bar -->
+    <text x="565" y="56" class="sans" font-size="14" font-weight="500" fill="#ECEFF2">Measured outcomes</text>
+    <text x="1140" y="56" text-anchor="end" class="mono" font-size="12" font-weight="400" fill="#6EBCFC">Production</text>
+    <line x1="545" y1="73" x2="1160" y2="73" stroke="#2D3135" stroke-width="1"/>
+
+    <!-- Column Header Row -->
+    <rect x="545" y="73" width="615" height="33" fill="#06080B"/>
+    <text x="565" y="94" class="sans" font-size="11.5" font-weight="500" letter-spacing="0.3" fill="#9DA2A8">System</text>
+    <text x="692" y="94" class="sans" font-size="11.5" font-weight="500" letter-spacing="0.3" fill="#9DA2A8">Before</text>
+    <text x="810" y="94" class="sans" font-size="11.5" font-weight="500" letter-spacing="0.3" fill="#9DA2A8">After</text>
+    <text x="924" y="94" class="sans" font-size="11.5" font-weight="500" letter-spacing="0.3" fill="#9DA2A8">Scope</text>
+    <line x1="545" y1="106" x2="1160" y2="106" stroke="#2D3135" stroke-width="1"/>
+
+    <!-- 5 Diff Rows -->
+    <text x="565" y="132.5" class="sans" font-size="13" font-weight="500" fill="#ECEFF2">Default model</text>
+    <rect x="682" y="116.5" width="108" height="24" rx="5" fill="#2F1A18"/>
+    <text x="692" y="132.5" class="mono" font-size="11.5" font-weight="400" fill="#F66D67" text-decoration="line-through">0.65</text>
+    <rect x="800" y="116.5" width="110" height="24" rx="5" fill="#162519"/>
+    <text x="810" y="132.5" class="mono" font-size="11.5" font-weight="500" fill="#61CB7C">0.75 AUC</text>
+    <text x="924" y="132.5" class="mono" font-size="11.5" font-weight="400" fill="#C3C8CC">Counterparty GNN, 150M+ txns</text>
+    <line x1="545" y1="151" x2="1160" y2="151" stroke="#2D3135" stroke-width="1"/>
+    <text x="565" y="177.5" class="sans" font-size="13" font-weight="500" fill="#ECEFF2">Early warning</text>
+    <rect x="682" y="161.5" width="108" height="24" rx="5" fill="#06080B" stroke="#2D3135" stroke-width="0.75"/>
+    <text x="692" y="177.5" class="mono" font-size="11.5" font-weight="400" fill="#9DA2A8">30d baseline</text>
+    <rect x="800" y="161.5" width="110" height="24" rx="5" fill="#162519"/>
+    <text x="810" y="177.5" class="mono" font-size="11.5" font-weight="500" fill="#61CB7C">0.87 AUC</text>
+    <text x="924" y="177.5" class="mono" font-size="11.5" font-weight="400" fill="#C3C8CC">-8% roll-forward (1 qtr)</text>
+    <line x1="545" y1="196" x2="1160" y2="196" stroke="#2D3135" stroke-width="1"/>
+    <text x="565" y="222.5" class="sans" font-size="13" font-weight="500" fill="#ECEFF2">Scoring API</text>
+    <rect x="682" y="206.5" width="108" height="24" rx="5" fill="#2F1A18"/>
+    <text x="692" y="222.5" class="mono" font-size="11.5" font-weight="400" fill="#F66D67" text-decoration="line-through">60 s, EC2</text>
+    <rect x="800" y="206.5" width="110" height="24" rx="5" fill="#162519"/>
+    <text x="810" y="222.5" class="mono" font-size="11.5" font-weight="500" fill="#61CB7C">28 s, Lambda</text>
+    <text x="924" y="222.5" class="mono" font-size="11.5" font-weight="400" fill="#C3C8CC">-74% infra cost, ~$30M/mo</text>
+    <line x1="545" y1="241" x2="1160" y2="241" stroke="#2D3135" stroke-width="1"/>
+    <text x="565" y="267.5" class="sans" font-size="13" font-weight="500" fill="#ECEFF2">GST default</text>
+    <rect x="682" y="251.5" width="108" height="24" rx="5" fill="#2F1A18"/>
+    <text x="692" y="267.5" class="mono" font-size="11.5" font-weight="400" fill="#F66D67" text-decoration="line-through">Gini 16</text>
+    <rect x="800" y="251.5" width="110" height="24" rx="5" fill="#162519"/>
+    <text x="810" y="267.5" class="mono" font-size="11.5" font-weight="500" fill="#61CB7C">Gini 36</text>
+    <text x="924" y="267.5" class="mono" font-size="11.5" font-weight="400" fill="#C3C8CC">30+ DPD at 12 months</text>
+  </g>
+  <!-- Crisp 1px Ledger Border on top -->
+  <rect x="545.5" y="29.5" width="614" height="256" rx="9.5" fill="none" stroke="#2D3135" stroke-width="1"/>
+</svg>
