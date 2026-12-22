@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 452" width="480" height="452" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Shreyansh Goyal, Machine Learning Engineer</title>
+  <desc id="hero-desc">Profile banner and measured outcomes across production credit risk systems.</desc>
+  <defs>
+    <style>
+      .sans { font-family: 'Host Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Atkinson Hyperlegible Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="479" height="451" rx="10" fill="#FAF8F4" stroke="#D0CDC7"/>
+  <text x="24" y="40" class="sans" font-size="16" fill="#5F5A55"><tspan fill="#116BB5" font-weight="500">Singapore</tspan> · NTU MSc Data Science · IIT Bombay '23</text>
+  <text x="24" y="92" class="sans" font-size="42" font-weight="500" letter-spacing="-1.2" fill="#17130F">Shreyansh Goyal</text>
+  <text x="24" y="126" class="sans" font-size="18" fill="#393430">Machine learning engineer. Three years in</text>
+  <text x="24" y="150" class="sans" font-size="18" fill="#393430">production credit risk and AWS serving.</text>
+  <rect x="24" y="172" width="432" height="40" rx="6" fill="#F4E6CE" stroke="#A15C00" stroke-opacity="0.45"/>
+  <rect x="38" y="188" width="8" height="8" rx="1.5" fill="#A15C00"/>
+  <text x="56" y="198" class="sans" font-size="17" font-weight="500" fill="#17130F">Open for Summer 2027 internships</text>
+  <rect x="24.5" y="232.5" width="431" height="196" rx="9.5" fill="#F2F0EB" stroke="#D0CDC7"/>
+  <text x="40" y="264" class="sans" font-size="17" font-weight="500" fill="#17130F">Default model</text>
+  <text x="318" y="264" text-anchor="end" class="mono" font-size="15" fill="#5F5A55">0.65</text>
+  <rect x="332" y="243" width="110" height="30" rx="5" fill="#DBEEDE"/>
+  <text x="387" y="263" text-anchor="middle" class="mono" font-size="16" font-weight="500" fill="#006B2D">0.75 AUC</text>
+  <line x1="25" y1="282" x2="455" y2="282" stroke="#D0CDC7"/>
+  <text x="40" y="313" class="sans" font-size="17" font-weight="500" fill="#17130F">Early warning</text>
+  <text x="318" y="313" text-anchor="end" class="mono" font-size="15" fill="#5F5A55">new system</text>
+  <rect x="332" y="292" width="110" height="30" rx="5" fill="#DBEEDE"/>
+  <text x="387" y="312" text-anchor="middle" class="mono" font-size="16" font-weight="500" fill="#006B2D">0.87 AUC</text>
+  <line x1="25" y1="331" x2="455" y2="331" stroke="#D0CDC7"/>
+  <text x="40" y="362" class="sans" font-size="17" font-weight="500" fill="#17130F">Scoring latency</text>
+  <text x="318" y="362" text-anchor="end" class="mono" font-size="15" fill="#5F5A55">60 s</text>
+  <rect x="332" y="341" width="110" height="30" rx="5" fill="#DBEEDE"/>
+  <text x="387" y="361" text-anchor="middle" class="mono" font-size="16" font-weight="500" fill="#006B2D">28 s</text>
+  <line x1="25" y1="380" x2="455" y2="380" stroke="#D0CDC7"/>
+  <text x="40" y="411" class="sans" font-size="17" font-weight="500" fill="#17130F">GST default</text>
+  <text x="318" y="411" text-anchor="end" class="mono" font-size="15" fill="#5F5A55">Gini 16</text>
+  <rect x="332" y="390" width="110" height="30" rx="5" fill="#DBEEDE"/>
+  <text x="387" y="410" text-anchor="middle" class="mono" font-size="16" font-weight="500" fill="#006B2D">Gini 36</text>
+</svg>

@@ -51,14 +51,14 @@
     <!-- 5 Diff Rows -->
     <text x="565" y="132.5" class="sans" font-size="13" font-weight="500" fill="#17130F">Default model</text>
     <rect x="682" y="116.5" width="108" height="24" rx="5" fill="#FFE4E1"/>
-    <text x="692" y="132.5" class="mono" font-size="11.5" font-weight="400" fill="#A83634" text-decoration="line-through">0.65</text>
+    <text x="692" y="132.5" class="mono" font-size="11.5" font-weight="400" fill="#A83634" text-decoration="line-through">0.65 AUC</text>
     <rect x="800" y="116.5" width="110" height="24" rx="5" fill="#DBEEDE"/>
     <text x="810" y="132.5" class="mono" font-size="11.5" font-weight="500" fill="#006B2D">0.75 AUC</text>
     <text x="924" y="132.5" class="mono" font-size="11.5" font-weight="400" fill="#393430">Counterparty GNN, 150M+ txns</text>
     <line x1="545" y1="151" x2="1160" y2="151" stroke="#D0CDC7" stroke-width="1"/>
     <text x="565" y="177.5" class="sans" font-size="13" font-weight="500" fill="#17130F">Early warning</text>
     <rect x="682" y="161.5" width="108" height="24" rx="5" fill="#E9E6E0" stroke="#D0CDC7" stroke-width="0.75"/>
-    <text x="692" y="177.5" class="mono" font-size="11.5" font-weight="400" fill="#5F5A55">30d baseline</text>
+    <text x="692" y="177.5" class="mono" font-size="11.5" font-weight="400" fill="#5F5A55">new system</text>
     <rect x="800" y="161.5" width="110" height="24" rx="5" fill="#DBEEDE"/>
     <text x="810" y="177.5" class="mono" font-size="11.5" font-weight="500" fill="#006B2D">0.87 AUC</text>
     <text x="924" y="177.5" class="mono" font-size="11.5" font-weight="400" fill="#393430">-8% roll-forward (1 qtr)</text>
