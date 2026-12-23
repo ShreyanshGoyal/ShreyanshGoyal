@@ -13,9 +13,11 @@ I build credit-risk models and run them in production. I spent three years doing
 
 ## Selected work
 
-**[Credit Scoring Service](https://github.com/ShreyanshGoyal/credit-scoring-service)** · [Live demo](https://credit-scoring-service-1042616833497.asia-southeast1.run.app/) (takes 10 to 15 s to wake)<br>
-A credit-scoring API with the checks I would want in production: input validation, drift monitoring, golden-row regression tests, and a container smoke test in CI. The drift monitor flags 0 of 8 features on normal traffic and 8 of 8 on a simulated population shift. The model is trained on synthetic data (AUC 0.82).<br>
-<sub>FastAPI · LightGBM · Docker · Cloud Run</sub>
+**[Credit Scoring Service and Incident Agent](https://github.com/ShreyanshGoyal/credit-scoring-service)** · [Live demo](https://credit-scoring-service-1042616833497.asia-southeast1.run.app/) (takes 10 to 15 s to wake)<br>
+A credit-scoring API with the checks I would want in production: input validation, drift monitoring, golden-row regression tests, and a container smoke test in CI. The drift monitor flags 0 of 8 features on normal traffic and 8 of 8 on a simulated population shift. The scoring model is trained on synthetic data (AUC 0.82).
+
+The incident agent investigates alerts on a second credit model. Hand-written rules run first, and a Claude agent with read-only tools takes only the alerts they cannot explain. A person must approve any action. On 60 simulated incidents, rules plus agent found the exact cause in 52, against 43 for the rules alone (p = 0.004). Of the 9 extra cases, 8 were fault types the rules do not cover. Neither got any of the 6 cases where the right answer was "not enough evidence", and a smaller model, Claude Haiku 5.5, lost to the rules on an earlier set (65 against 76 of 82). The demo replays saved agent runs and does not call a model.<br>
+<sub>FastAPI · LightGBM · Claude · SQL · Docker · Cloud Run</sub>
 
 **[Shopping Assist](https://github.com/ShreyanshGoyal/shopping_assist)** · [Video (4:15)](https://www.youtube.com/watch?v=zikCLpdfRzk)<br>
 A product-search agent for TechJam 2026 that scored 0.975 on the official benchmark, against 0.107 for the baseline. I suspected the benchmark mostly rewarded text matching, so I built a second one with an LLM-simulated customer who paraphrases. The same agent fell to 0.35. Adding LLM slot extraction, dense retrieval, and reranking raised it to 0.79.<br>
